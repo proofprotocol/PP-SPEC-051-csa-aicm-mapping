@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-051: Proof of Efficacy Mapping to the CSA AI Controls Matrix (AICM)
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
