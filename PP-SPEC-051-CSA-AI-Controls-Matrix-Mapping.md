@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | Cloud Security Alliance AI Controls Matrix (AICM) v1.1 (released June 22, 2026) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -96,7 +96,7 @@ External frameworks can identify **what to test or examine**. Proof Protocol ind
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use the CSA AI Controls Matrix (AICM), another recognized framework, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -118,7 +118,7 @@ CSA makes the AICM freely available for download from its website. CSA's website
 
 This specification therefore references AICM identifiers, domain names, pillar names, and structural terms only. It does not reproduce, translate, or redistribute AICM content, and it does not use CSA logos. Requests for uses not covered by CSA's terms SHOULD be directed to CSA.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
@@ -130,7 +130,7 @@ No AICM-specific attribution text could be confirmed from a public CSA page at t
 
 Recommended citation: Cloud Security Alliance, *AI Controls Matrix (AICM) v1.1*, released June 22, 2026, https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1.
 
-If any portion of AICM text is quoted under fair use, it MUST be attributed to the Cloud Security Alliance AI Controls Matrix and the applicable version, consistent with CSA's terms. This specification reproduces only identifiers, names, and structural terms, so no CSA content is redistributed, modified, or reLicensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+If any portion of AICM text is quoted under fair use, it MUST be attributed to the Cloud Security Alliance AI Controls Matrix and the applicable version, consistent with CSA's terms. This specification reproduces only identifiers, names, and structural terms, so no CSA content is redistributed, modified, or reLicensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
@@ -138,4 +138,4 @@ This mapping is versioned independently of the CSA AI Controls Matrix (AICM). Ma
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
